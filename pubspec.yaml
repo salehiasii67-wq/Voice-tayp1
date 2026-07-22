@@ -1,0 +1,22 @@
+name: voice_translator_app
+description: اپلیکیشن تایپ صوتی با ترجمه فارسی و انگلیسی
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  speech_to_text: ^6.6.0
+  google_mlkit_translation: ^0.11.0
+  fluttertoast: ^8.2.8
+  provider: ^6.1.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
